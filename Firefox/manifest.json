@@ -1,0 +1,17 @@
+{
+  "manifest_version": 2,
+  "name": "Mi Tiempo",
+  "description": "Comparte con Mi Tiempo las pestañas permitidas en esta PC.",
+  "version": "1.0.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "mi-tiempo@local.invalid",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["browsingActivity","websiteActivity","websiteContent"] }
+    }
+  },
+  "incognito": "not_allowed",
+  "background": { "scripts": ["fondo.js"] },
+  "permissions": ["nativeMessaging","tabs","http://*/*","https://*/*"],
+  "browser_action": { "default_title": "Reconectar Mi Tiempo" }
+}

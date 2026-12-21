@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Motor/Motor.csproj" />
+  <Project Path="Datos/Datos.csproj" />
+  <Project Path="Pruebas/Pruebas.csproj" />
+  <Project Path="MiTiempo/MiTiempo.csproj" />
+  <Project Path="Enlace/Enlace.csproj" />
+</Solution>

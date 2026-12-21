@@ -1,0 +1,7 @@
+{
+  "name": "mx.mitiempo",
+  "description": "Mi Tiempo para Windows",
+  "path": "Enlace.exe",
+  "type": "stdio",
+  "allowed_extensions": ["mi-tiempo@local.invalid"]
+}

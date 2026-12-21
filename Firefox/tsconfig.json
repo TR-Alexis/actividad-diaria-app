@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "none",
+    "strict": true,
+    "skipLibCheck": true,
+    "outFile": "dist/fondo.js"
+  },
+  "files": ["privacidad.ts","fondo.ts"]
+}

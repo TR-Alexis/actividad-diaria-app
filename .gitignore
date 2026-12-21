@@ -1,0 +1,10 @@
+bin/
+obj/
+.dotnet/
+artifacts/
+node_modules/
+dist/
+*.db*
+.vs/
+*.user
+.tmp/

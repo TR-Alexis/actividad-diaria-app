@@ -1,0 +1,10 @@
+{
+  "name": "mi-tiempo-firefox",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc && node empaquetar.mjs",
+    "test": "npm run build && node --test pruebas.mjs"
+  },
+  "devDependencies": { "typescript": "5.9.3", "@types/firefox-webext-browser": "120.0.4" }
+}
